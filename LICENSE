@@ -61,7 +61,8 @@ Copyright (c) 2026 kiosq911. All rights reserved.
 
 ■ 5. その他
 
-  5.1. 本ソフトは通信を行いません。
+  5.1. 本ソフトは本ツールの更新以外では通信を行いません
+       （歯車の［新しい版を確かめる］を押したときだけ、GitHub の公開ページを読みます）。
        開発者や第三者へ利用者の情報を収集・送信することはありません。
        文書の中の http・https・mailto のリンクを利用者が押したときは、
        そのリンクを既定のブラウザに渡します。リンク先との通信は
@@ -128,7 +129,9 @@ following terms. In case of any discrepancy, the Japanese text above prevails.
 
 5. MISCELLANEOUS
 
-  5.1. The Software performs no network communication. It does not collect
+  5.1. The Software performs no network communication other than updating
+       itself (only when you press [Check for a new version] in Settings, it
+       reads GitHub's public pages). It does not collect
        or transmit any user information to the author or any third party.
        When you click an http, https, or mailto link in a document, the
        Software hands the link to your default web browser; any connection
