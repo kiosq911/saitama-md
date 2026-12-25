@@ -6,7 +6,8 @@
 
 インストール不要。ZIP を展開して `saitama-md.exe` を起動するだけです。レジストリへは書き込みません（フォントの名前を探すときに読むだけです）。
 設定・控え・最近開いたファイルの一覧は `saitama-md.exe` の隣の `_configs` フォルダに置きます。
-**やめるときは、展開したフォルダを削除して終わりです。**（歯車の設定で置き場を AppData に切り替えた場合は、`%APPDATA%\saitama-md` と `%LOCALAPPDATA%\saitama-md` の 2 つのフォルダも消してください）
+**やめるときは、展開したフォルダを削除して終わりです。**（歯車の設定で置き場を AppData に切り替えた場合は、`%APPDATA%\saitama-md` と `%LOCALAPPDATA%\saitama-md` の 2 つのフォルダも消してください）  
+exe の隣に書けなかったときは、AppData の `%LOCALAPPDATA%\saitama-md\backups\unsaved\` にも書きかけの控え（保存していない字）が残ることがあります。
 
 > ⚠ **動作の確認を進めている段階です。** 大切なファイルは、まずコピーで試してください。
 
