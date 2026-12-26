@@ -70,7 +70,6 @@
 - `cc` 1.11.0 MIT OR Apache-2.0
 - `cfg-if` 1.0.5 MIT OR Apache-2.0
 - `cfg_aliases` 0.2.2 MIT
-- `cgl` 0.3.2 MIT OR Apache-2.0
 - `chrono` 0.4.45 MIT OR Apache-2.0
 - `clipboard-win` 5.4.3 BSL-1.0
 - `codespan-reporting` 0.13.1 Apache-2.0
@@ -111,7 +110,6 @@
 - `egui_commonmark` 0.26.0 MIT OR Apache-2.0
 - `egui_commonmark_backend` 0.26.0 MIT OR Apache-2.0
 - `egui_extras` 0.37.0 MIT OR Apache-2.0
-- `egui_glow` 0.37.0 MIT OR Apache-2.0
 - `egui_kittest` 0.37.0 MIT OR Apache-2.0
 - `either` 1.19.0 MIT OR Apache-2.0
 - `emath` 0.37.0 MIT OR Apache-2.0
@@ -161,9 +159,6 @@
 - `gl_generator` 0.14.0 Apache-2.0
 - `glifo` 0.3.0 Apache-2.0 OR MIT
 - `glow` 0.17.0 MIT OR Apache-2.0 OR Zlib
-- `glutin` 0.32.3 Apache-2.0
-- `glutin-winit` 0.5.0 MIT
-- `glutin_egl_sys` 0.7.1 Apache-2.0
 - `glutin_wgl_sys` 0.6.1 Apache-2.0
 - `gpu-allocator` 0.28.0 MIT OR Apache-2.0
 - `guillotiere` 0.7.0 MIT OR Apache-2.0
@@ -337,7 +332,6 @@
 - `scopeguard` 1.2.0 MIT OR Apache-2.0
 - `self_cell` 1.3.0 Apache-2.0 OR GPL-2.0-only
 - `semver` 1.0.28 MIT OR Apache-2.0
-- `send_wrapper` 0.6.0 MIT OR Apache-2.0
 - `serde` 1.0.229 MIT OR Apache-2.0
 - `serde_core` 1.0.229 MIT OR Apache-2.0
 - `serde_derive` 1.0.229 MIT OR Apache-2.0
@@ -1350,8 +1344,6 @@ limitations under the License.
 
 使っている部品（「部品の一覧」の行と区別するため、ここは `*` の行）:
 
-* `glutin` 0.32.3
-* `glutin_egl_sys` 0.7.1
 * `glutin_wgl_sys` 0.6.1
 
 ~~~~text
@@ -2268,7 +2260,6 @@ DEALINGS IN THE SOFTWARE.
 
 使っている部品（「部品の一覧」の行と区別するため、ここは `*` の行）:
 
-* `cgl` 0.3.2
 * `core-foundation-sys` 0.8.7
 * `core-foundation` 0.9.4
 * `core-graphics-types` 0.1.3
@@ -3922,6 +3913,41 @@ THE SOFTWARE.
 
 使っている部品（「部品の一覧」の行と区別するため、ここは `*` の行）:
 
+* `eframe` 0.37.0
+
+~~~~text
+Copyright (c) 2018-2021 Emil Ernerfeldt <emil.ernerfeldt@gmail.com>
+
+Permission is hereby granted, free of charge, to any
+person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the
+Software without restriction, including without
+limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software
+is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice
+shall be included in all copies or substantial portions
+of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
+SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
+
+~~~~
+
+### MIT License
+
+使っている部品（「部品の一覧」の行と区別するため、ここは `*` の行）:
+
 * `getrandom` 0.3.4
 
 ~~~~text
@@ -5332,35 +5358,6 @@ THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR I
 
 使っている部品（「部品の一覧」の行と区別するため、ここは `*` の行）:
 
-* `glutin-winit` 0.5.0
-
-~~~~text
-Copyright © 2022 Kirill Chibisov
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the “Software”), to deal
-in the Software without restriction, including without limitation the rights to
-use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies
-of the Software, and to permit persons to whom the Software is furnished to do
-so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
-THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-
-~~~~
-
-### MIT License
-
-使っている部品（「部品の一覧」の行と区別するため、ここは `*` の行）:
-
 * `epaint_default_fonts` 0.37.0
 
 ~~~~text
@@ -6002,12 +5999,10 @@ SOFTWARE.
 * `dispatch` 0.2.0
 * `dpi` 0.1.2
 * `ecolor` 0.37.0
-* `eframe` 0.37.0
 * `egui-wgpu` 0.37.0
 * `egui-winit` 0.37.0
 * `egui` 0.37.0
 * `egui_extras` 0.37.0
-* `egui_glow` 0.37.0
 * `egui_kittest` 0.37.0
 * `emath` 0.37.0
 * `epaint` 0.37.0
@@ -6510,7 +6505,6 @@ DEALINGS IN THE SOFTWARE.
 * `rustix` 1.1.6
 * `rustversion` 1.0.23
 * `semver` 1.0.28
-* `send_wrapper` 0.6.0
 * `serde` 1.0.229
 * `serde_core` 1.0.229
 * `serde_derive` 1.0.229
