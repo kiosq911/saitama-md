@@ -47,6 +47,7 @@ exe の隣に書けなかったときは、AppData の `%LOCALAPPDATA%\saitama-m
 | 編集 / 閲覧 | Ctrl+E | 閲覧（プレビュー全面）と編集（左右分割）の切り替え |
 | 検索 | Ctrl+F・F3 / Shift+F3 | 本文の中の字を探す。英字の大文字小文字は区別しない |
 | 置換 | Ctrl+H | 検索の帯に置き換える字の欄が出る。[置換]・[すべて置換]。Ctrl+Z の1回で元に戻る |
+| 字下げ / 戻す | Tab / Shift+Tab | 編集欄で選んだ行をまとめて 1 段字下げする / 1 段戻す。Ctrl+Z の1回で元に戻る |
 | 矩形 | Alt+Shift+R | 編集中に四角に選ぶ。Ctrl+C・Ctrl+X・Ctrl+V が使える |
 | 次のタブ / 前のタブ | Ctrl+Tab / Ctrl+Shift+Tab | タブの切り替え（Ctrl+PageDown / Ctrl+PageUp でも） |
 | タブを閉じる | Ctrl+W | 今のタブを閉じる |
